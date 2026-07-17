@@ -1,4 +1,4 @@
-# discord-webhook-logger
+﻿# discord-webhook-logger
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-339933?logo=node.js&logoColor=white)](#)
@@ -27,7 +27,7 @@ Teams want Slack-like alerts without Slack pricing. Discord webhooks are free bu
 ## Installation
 
 ```bash
-git clone https://github.com/Davebot498/discord-webhook-logger.git
+git clone https://github.com/meetdavehq/discord-webhook-logger.git
 cd discord-webhook-logger
 copy .env.example .env
 # paste webhook URL
@@ -112,6 +112,16 @@ Treat URL like a password — anyone with it can post.
 ## Future improvements
 
 - Batch multiple embeds  
+
+
+## Author
+
+Built by **Dave** ([@meetdavehq](https://github.com/meetdavehq)) as part of the Build100 challenge.
+
+- Portfolio: [meetdave.space](https://meetdave.space)
+- GitHub: [github.com/meetdavehq](https://github.com/meetdavehq)
+- Email: olumefundavid@gmail.com
+
 
 ---
 
